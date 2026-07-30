@@ -1,0 +1,31 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --font-cormorant: "Cormorant Garamond", Georgia, serif;
+  --font-inter: "Inter", sans-serif;
+
+  --rose-bg:      #FAF5F5;
+  --rose-text:    #1A1414;
+  --rose-primary: #825E5E;
+  --rose-light:   #C4A5A5;
+  --rose-pale:    #EDD9D9;
+  --rose-dark:    #4A3C3C;
+  --rose-muted:   #6B6B6B;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: auto;
+}
+
+body {
+  background-color: var(--rose-bg);
+  color: var(--rose-text);
+  font-family: var(--font-inter);
+  -webkit-font-smoothing: antialiased;
+}
