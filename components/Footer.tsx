@@ -1,4 +1,5 @@
 import { AtSign, Phone } from "lucide-react"
+import Logo from "@/components/Logo"
 
 const NAV_LINKS = [
   { label: "Sobre", href: "#sobre" },
@@ -13,9 +14,12 @@ export default function Footer() {
       <div className="mx-auto max-w-7xl px-6 md:px-10">
         <div className="grid grid-cols-1 gap-10 md:grid-cols-3 md:gap-8">
           <div>
-            <p className="font-cormorant text-[1.2rem] font-semibold text-rose-bg">
-              Dra. Clara Vasconcelos
-            </p>
+            <div className="flex items-center gap-2.5">
+              <Logo className="h-6 w-6 shrink-0 text-rose-light" />
+              <p className="font-cormorant text-[1.2rem] font-semibold text-rose-bg">
+                Dra. Clara Vasconcelos
+              </p>
+            </div>
             <p className="font-inter text-[13px] text-rose-light">Harmonização Facial</p>
             <p className="mt-3 font-inter text-sm text-rose-pale/60">
               Harmonização com técnica e naturalidade.

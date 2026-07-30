@@ -3,6 +3,7 @@
 import { useEffect, useState } from "react"
 import { AnimatePresence, motion } from "framer-motion"
 import { Menu, MessageCircle, X } from "lucide-react"
+import Logo from "@/components/Logo"
 
 const NAV_LINKS = [
   { label: "Sobre", href: "#sobre" },
@@ -43,9 +44,12 @@ export default function Navbar() {
       }`}
     >
       <div className="mx-auto flex h-20 max-w-7xl items-center justify-between px-6 md:px-10">
-        <a href="#hero" className={`flex flex-col leading-tight ${textColor}`}>
-          <span className="font-cormorant text-xl font-semibold">Dra. Clara Vasconcelos</span>
-          <span className="font-inter text-[11px] tracking-wide text-rose-primary">Harmonização Facial</span>
+        <a href="#hero" className={`flex items-center gap-2.5 ${textColor}`}>
+          <Logo className={`h-7 w-7 shrink-0 ${scrolled ? "text-rose-light" : "text-rose-primary"}`} />
+          <span className="flex flex-col leading-tight">
+            <span className="font-cormorant text-xl font-semibold">Dra. Clara Vasconcelos</span>
+            <span className="font-inter text-[11px] tracking-wide text-rose-primary">Harmonização Facial</span>
+          </span>
         </a>
 
         <nav className="absolute left-1/2 hidden -translate-x-1/2 md:flex md:items-center md:gap-10">
